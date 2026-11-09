@@ -1,6 +1,6 @@
 ### Olá, eu sou o Sávio 👋
 
-Desenvolvedor full stack do Rio de Janeiro. Construo produtos web do começo ao fim, da coleta de dados à interface, e gosto de projetos que as pessoas usam de verdade: ferramentas do dia a dia, dados públicos que viram app, jogos.
+Desenvolvedor full stack do Rio de Janeiro. Construo produtos web do começo ao fim, da coleta de dados à interface.
 
 ### 🛠️ Projetos
 
@@ -15,7 +15,3 @@ Desenvolvedor full stack do Rio de Janeiro. Construo produtos web do começo ao 
 ### 💻 Tecnologias
 
 `Java` · `Python` · `TypeScript` · `JavaScript` · `React` · `React Native` · `Node.js` · `Spring Boot` · `SQL` · `PostgreSQL` · `Docker` · `UI/UX`
-
-### 🎯 Interesses
-
-Mobilidade urbana · dados abertos · jogos de simulação e esporte · produtos que resolvem problemas do dia a dia
